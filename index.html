@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Matthew Short, Ed.D. — Candidate Portfolio — Director of Teacher Education Induction</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1c1b18;
+    --paper:#fcfbf8;
+    --panel:#f5f3ec;
+    --steel:#5d6066;
+    --brass:#8a6a24;
+    --brass-soft:#b08e45;
+    --line:#ddd7c8;
+    --serif:'Newsreader', Georgia, 'Times New Roman', serif;
+    --sans:'IBM Plex Sans', -apple-system, Segoe UI, sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto} *{transition:none !important;animation:none !important}}
+  body{background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:17px;line-height:1.6}
+
+  .frame{display:grid;grid-template-columns:300px 1fr;min-height:100vh;max-width:1200px;margin:0 auto}
+
+  /* ---- spine / rail ---- */
+  .rail{border-right:1px solid var(--line);padding:44px 30px 30px 34px;position:relative;background:var(--panel)}
+  .spine{position:absolute;top:0;left:0;bottom:0;width:10px;background:var(--ink)}
+  .spine span{position:absolute;top:42px;left:50%;transform:translateX(-50%) rotate(180deg);writing-mode:vertical-rl;
+    font-family:var(--sans);font-size:9px;letter-spacing:.34em;color:var(--brass-soft);white-space:nowrap}
+  .rail-inner{position:sticky;top:36px}
+  .eyebrow{font-family:var(--sans);font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--brass);margin-bottom:14px}
+  .name{font-size:31px;font-weight:600;line-height:1.12;letter-spacing:-.01em}
+  .cred{font-size:17px;font-style:italic;color:var(--steel);margin-top:4px}
+  .seeking{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);font-size:14.5px;line-height:1.5;color:var(--steel)}
+  .seeking strong{color:var(--ink);font-weight:600}
+  nav{margin-top:30px}
+  nav .navlabel{font-family:var(--sans);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--steel);margin-bottom:10px}
+  .tab{display:flex;align-items:baseline;gap:10px;width:100%;text-align:left;background:none;border:none;cursor:pointer;
+    font-family:var(--serif);font-size:16.5px;color:var(--steel);padding:7px 0;border-bottom:1px solid transparent;transition:color .15s}
+  .tab .dot{width:7px;height:7px;border-radius:50%;border:1px solid var(--brass);background:transparent;flex:none;transform:translateY(-1px);transition:background .15s}
+  .tab:hover{color:var(--ink)}
+  .tab[aria-selected="true"]{color:var(--ink);font-weight:600}
+  .tab[aria-selected="true"] .dot{background:var(--brass)}
+  .tab:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+  .contact{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);font-family:var(--sans);font-size:12.5px;line-height:1.8;color:var(--steel)}
+  .contact a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+  .contact a:hover{border-color:var(--brass)}
+
+  /* ---- content ---- */
+  main{padding:52px 56px 70px}
+  section{display:none}
+  section.active{display:block;animation:fade .25s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+
+  .dochead{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;flex-wrap:wrap;
+    border-bottom:2px solid var(--ink);padding-bottom:14px;margin-bottom:26px}
+  .dochead h1{font-size:34px;font-weight:600;line-height:1.1;letter-spacing:-.012em}
+  .dochead .kicker{font-family:var(--sans);font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--brass);margin-bottom:8px}
+  .dl{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.04em;color:var(--paper);background:var(--ink);
+    padding:9px 14px;text-decoration:none;white-space:nowrap;border:1px solid var(--ink);transition:background .15s,color .15s}
+  .dl:hover{background:var(--brass);border-color:var(--brass)}
+  .dl:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+
+  h2{font-size:21px;font-weight:600;margin:30px 0 10px}
+  h3{font-size:17.5px;font-weight:600;margin:20px 0 6px}
+  p{margin-bottom:13px;max-width:66ch}
+  .lede{font-size:20px;line-height:1.55;font-weight:500;max-width:60ch}
+  .pull{font-size:22.5px;font-style:italic;line-height:1.45;border-left:3px solid var(--brass);padding:6px 0 6px 22px;margin:26px 0;max-width:56ch;color:#33322e}
+  ul{margin:0 0 14px 0;padding-left:0;list-style:none;max-width:68ch}
+  li{padding-left:22px;position:relative;margin-bottom:8px}
+  li::before{content:"";position:absolute;left:2px;top:.62em;width:6px;height:6px;background:var(--brass);border-radius:50%}
+  em{font-style:italic}
+  .note{font-family:var(--sans);font-size:12.5px;color:var(--steel);border:1px solid var(--line);background:var(--panel);padding:10px 14px;margin:0 0 22px;max-width:68ch}
+
+  table{border-collapse:collapse;width:100%;margin:8px 0 20px;font-size:15.5px}
+  th{font-family:var(--sans);font-size:11px;letter-spacing:.14em;text-transform:uppercase;text-align:left;color:var(--steel);
+    border-bottom:2px solid var(--ink);padding:8px 14px 8px 0}
+  td{border-bottom:1px solid var(--line);padding:11px 14px 11px 0;vertical-align:top}
+  td:first-child{font-weight:600;width:34%}
+
+  .phase{margin-bottom:26px}
+  .phase .ph-label{font-family:var(--sans);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);margin-bottom:4px}
+
+  .masthead{text-align:center;border-top:3px double var(--ink);border-bottom:3px double var(--ink);padding:18px 8px;margin-bottom:26px}
+  .masthead .mh-title{font-size:30px;font-weight:700;letter-spacing:.02em}
+  .masthead .mh-sub{font-style:italic;color:var(--steel);font-size:15px;margin-top:4px}
+  .masthead .mh-vol{font-family:var(--sans);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--steel);margin-top:8px}
+
+  footer{border-top:1px solid var(--line);margin-top:56px;padding-top:18px;font-family:var(--sans);font-size:12px;color:var(--steel);
+    display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+
+  @media (max-width:860px){
+    .frame{grid-template-columns:1fr}
+    .rail{border-right:none;border-bottom:1px solid var(--line);padding:34px 24px 18px 34px}
+    .rail-inner{position:static}
+    nav{display:flex;flex-wrap:wrap;gap:2px 18px;margin-top:20px}
+    nav .navlabel{width:100%}
+    .tab{width:auto}
+    main{padding:34px 24px 50px}
+    .dochead h1{font-size:27px}
+  }
+  @media print{
+    .rail,.dl,footer .noprint{display:none}
+    .frame{display:block}
+    section{display:none}
+    section.active{display:block}
+    body{background:#fff;font-size:12pt}
+  }
+</style>
+</head>
+<body>
+<div class="frame">
+  <aside class="rail">
+    <div class="spine" aria-hidden="true"><span>SHORT&nbsp;&nbsp;·&nbsp;&nbsp;TEACHER EDUCATION INDUCTION&nbsp;&nbsp;·&nbsp;&nbsp;2026</span></div>
+    <div class="rail-inner">
+      <div class="eyebrow">Candidate Portfolio</div>
+      <div class="name">Matthew Short</div>
+      <div class="cred">Ed.D., Educational Leadership</div>
+      <div class="seeking"><strong>Director of Teacher Education Induction</strong><br>College of Education and Human Development<br>Texas A&amp;M University-San Antonio</div>
+      <nav role="tablist" aria-label="Portfolio documents">
+        <div class="navlabel">Documents</div>
+        <button class="tab" role="tab" aria-selected="true" data-target="overview"><span class="dot"></span>Overview</button>
+        <button class="tab" role="tab" aria-selected="false" data-target="plan"><span class="dot"></span>30-60-90 Day Plan</button>
+        <button class="tab" role="tab" aria-selected="false" data-target="matrix"><span class="dot"></span>Qualifications Matrix</button>
+        <button class="tab" role="tab" aria-selected="false" data-target="newsletter"><span class="dot"></span>Work Sample: Newsletter</button>
+        <button class="tab" role="tab" aria-selected="false" data-target="pd"><span class="dot"></span>Work Sample: PD Session</button>
+      </nav>
+      <div class="contact">
+        210-912-4174<br>
+        <a href="mailto:mshort0590@gmail.com">mshort0590@gmail.com</a><br>
+        Schertz, Texas
+      </div>
+    </div>
+  </aside>
+
+  <main>
+    <!-- OVERVIEW -->
+    <section id="overview" class="active" role="tabpanel">
+      <div class="dochead">
+        <div>
+          <div class="kicker">To the Search Committee</div>
+          <h1>The work of keeping teachers</h1>
+        </div>
+      </div>
+      <p class="lede">This portfolio accompanies my application for Director of Teacher Education Induction. It contains a 90-day plan for the role, a matrix mapping the posting to my record, and two samples of the kind of work I would produce in the first semester.</p>
+      <p>I have spent more than thirteen years in Texas K-12 classrooms and now serve as a Clinical Field Supervisor, observing and coaching teacher candidates in the field every week. The role you are hiring for sits exactly where my career has been pointed: the doorway between preparation and practice, where new teachers either take root or walk away.</p>
+      <div class="pull">Ready from Day One is a promise about the first day. Induction is how the college keeps that promise through day one thousand.</div>
+      <p>The position carries one number: the percentage of candidates completing program requirements and TEA certification. With House Bill 2 funding structured mentorship for every beginning Texas teacher starting in 2026-27, and with preparation programs now recognized for every graduate who finishes certification and stays, this is the right moment to build the strongest induction operation in the region. The documents here describe how I would begin.</p>
+      <h2>In this portfolio</h2>
+      <ul>
+        <li><strong>30-60-90 Day Plan.</strong> Listen and audit, build systems, execute and report: a first quarter with named deliverables.</li>
+        <li><strong>Qualifications Matrix.</strong> Every requirement of the posting, mapped line by line to specific evidence.</li>
+        <li><strong>Work Sample: Network Newsletter.</strong> A mock first issue of a monthly communication to candidates, novice teachers, and alumni.</li>
+        <li><strong>Work Sample: Induction PD Session.</strong> A complete 90-minute working session designed for first-year teachers in October, the documented low point of the novice year.</li>
+      </ul>
+      <p>Each document can be downloaded in Word format from its page. Thank you for your time and consideration.</p>
+    </section>
+
+    <!-- PLAN -->
+    <section id="plan" role="tabpanel">
+      <div class="dochead">
+        <div>
+          <div class="kicker">Document One</div>
+          <h1>30-60-90 Day Plan</h1>
+        </div>
+      </div>
+      <p><em>Guiding metric: the percentage of program candidates and graduates completing preparation requirements and earning TEA certification. Every action below builds toward moving that number and retaining Jaguar educators through their first three years in the classroom.</em></p>
+
+      <div class="phase">
+        <div class="ph-label">Days 1-30</div>
+        <h2 style="margin-top:2px">Listen and Audit</h2>
+        <ul>
+          <li>Meet individually with the Dean's Office, the Office of Clinical Experiences, the certification officer, program faculty, and current university supervisors to learn priorities, history, and pain points.</li>
+          <li>Audit the JAGS Educator Portal and existing records to establish a baseline: certification completion rates for the last three cohorts, graduate employment status, and current contact information coverage.</li>
+          <li>Segment all recent graduates into four groups: certified and employed, certified and seeking employment, employed but not yet certified, and disengaged. Each group receives a distinct support pathway.</li>
+          <li>Inventory all communication channels and document the current calendar of network events, including Jags ROAR, JAGSymposium, and the Teacher Fair.</li>
+          <li>Introduce myself to district and campus partners employing the largest numbers of TAMUSA graduates; listen before proposing.</li>
+        </ul>
+      </div>
+
+      <div class="phase">
+        <div class="ph-label">Days 31-60</div>
+        <h2 style="margin-top:2px">Build Systems</h2>
+        <ul>
+          <li>Stand up a longitudinal graduate tracking system with employment status, certification status, and contact history, reportable to the Dean in dashboard form.</li>
+          <li>Begin classroom visits with year 1-3 teachers, prioritizing those flagged by principals or self-referral, using a consistent coaching cycle: observe, debrief with evidence, set one growth target, follow up.</li>
+          <li>Launch a predictable communication cadence: a monthly network newsletter, a refreshed program webpage, and an editorial calendar for social media.</li>
+          <li>Map induction PD to the arc of the novice year and draft the spring PD calendar with dates, presenters, and facilities.</li>
+          <li>Open HB 2 partnership conversations with district leadership: the PREP Mentorship Program allotment ($3,000 per beginning teacher, first funded in 2026-27) positions TAMUSA as the induction partner of choice.</li>
+          <li>Begin Teacher Fair logistics with the Office of Clinical Experiences: district registration, facilities, and candidate preparation workshops.</li>
+        </ul>
+      </div>
+
+      <div class="phase">
+        <div class="ph-label">Days 61-90</div>
+        <h2 style="margin-top:2px">Execute and Report</h2>
+        <ul>
+          <li>Deliver the first quarterly report to the Dean: baseline certification completion data, graduate employment picture, contact coverage, and proposed targets for the academic year.</li>
+          <li>Host the first induction PD event and publish outcomes to the network.</li>
+          <li>Run a certification completion campaign for the employed-but-uncertified group: TExES preparation resources, HB 2 fee waivers and incentive information, and individual completion plans.</li>
+          <li>Present proposed programming and timelines for Jags ROAR and JAGSymposium to the Dean's Office and designees.</li>
+          <li>Deliver a draft induction partnership framework the college can extend to districts under the PREP allotment, including mentor coordination and classroom visit protocols.</li>
+        </ul>
+      </div>
+
+      <h2>What success looks like at day 90</h2>
+      <ul>
+        <li>A verified baseline for certification completion and graduate employment, with named targets.</li>
+        <li>Every year 1-3 graduate contacted at least once; classroom visits underway on a published schedule.</li>
+        <li>Communication channels active on a predictable cadence, with one central hub for the network.</li>
+        <li>At least two district partnership conversations advanced toward formal HB 2 induction collaboration.</li>
+        <li>The Dean's Office holding a report it can hand to the Provost that shows exactly where the program stands and where it is going.</li>
+      </ul>
+    </section>
+
+    <!-- MATRIX -->
+    <section id="matrix" role="tabpanel">
+      <div class="dochead">
+        <div>
+          <div class="kicker">Document Two</div>
+          <h1>Qualifications Matrix</h1>
+        </div>
+      </div>
+      <p><em>Each requirement of the posting, mapped to specific evidence.</em></p>
+      <table>
+        <thead><tr><th>Posting requirement</th><th>Evidence</th></tr></thead>
+        <tbody>
+          <tr><td>Master's degree in Education Administration or higher in a related field</td><td>Ed.D. in Educational Leadership, University of Mary Hardin-Baylor. Exceeds the requirement.</td></tr>
+          <tr><td>Ten (10) years of related experience in elementary and secondary teaching</td><td>Thirteen-plus years of K-12 experience in Texas public schools across elementary and secondary settings.</td></tr>
+          <tr><td>Skills in the observation and mentorship of beginning teachers</td><td>Current Clinical Field Supervisor, Western Governors University: full observation cycles, evidence-based debriefs, growth planning, and evaluation of teacher candidates in partner school districts.</td></tr>
+          <tr><td>Ability to effectively develop and deliver professional development</td><td>Statewide presenter (TCEA, TAGT, txEDCON, TALE); Ron Clark Academy Global Ambassador; author of practitioner titles including <em>The S.H.O.R.T. Method</em>; designed and delivered campus and district PD.</td></tr>
+          <tr><td>Demonstrated ability to work successfully with K-12 students, K-12 faculty, administrators, university students, and university faculty</td><td>Career spanning the classroom, campus-level instructional support, university clinical supervision, and service as an elected school board trustee working directly with superintendents and district administration.</td></tr>
+          <tr><td>Demonstrated strong communication and leadership abilities</td><td>Elected trustee; doctorate in educational leadership; published author of multiple education titles; frequent conference speaker.</td></tr>
+          <tr><td>Ability to effectively collaborate with various stakeholders</td><td>Ongoing collaboration with district HR offices, campus principals, mentor teachers, and university program staff in the clinical supervision role; nonprofit and community program leadership.</td></tr>
+          <tr><td>Strong command of technology to maintain website and social media resources</td><td>Builds and operates websites, email automation, newsletters, and social content pipelines for professional and publishing brands; comfortable owning an editorial calendar end to end.</td></tr>
+          <tr><td>Ability to collect, analyze, and report program data for continued program improvement</td><td>Doctoral research training; designs and maintains tracking systems and databases as standard practice; documents candidate performance data across supervision caseloads.</td></tr>
+          <tr><td>Ability to work effectively with individuals from multiple communities and cultures</td><td>Career service in diverse Texas public schools, including Title I campuses; ESL and Gifted/Talented certified; committed to campus-based, community-facing support.</td></tr>
+          <tr><td>Maintain professional certification</td><td>Active Texas certifications: Core Subjects EC-6, Special Education EC-12, ESL, Gifted and Talented, Music EC-12.</td></tr>
+          <tr><td>May teach one teacher education course</td><td>Prepared and eager to teach; doctorate plus current clinical supervision experience align with methods, management, and field-based coursework.</td></tr>
+          <tr><td>Preferred: PD experience; leadership experience; teacher mentorship/preparation work</td><td>All three preferred qualifications met: PD design and delivery record, elected and organizational leadership, and current daily work in teacher preparation and mentorship.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section id="newsletter" role="tabpanel">
+      <div class="dochead">
+        <div>
+          <div class="kicker">Document Three · Sample Work Product</div>
+          <h1>Network Newsletter</h1>
+        </div>
+      </div>
+      <div class="note">Prepared as a sample for interview purposes: a mock first issue of the monthly communication I would send to candidates, novice teachers, and alumni.</div>
+      <div class="masthead">
+        <div class="mh-title">THE JAGUAR EDUCATOR NETWORK</div>
+        <div class="mh-sub">News and support for TAMUSA teacher candidates, novice teachers, and alumni</div>
+        <div class="mh-vol">Volume 1, Issue 1 · College of Education and Human Development</div>
+      </div>
+      <h2>From the Director</h2>
+      <p>Welcome to the first issue of the Jaguar Educator Network newsletter. If you completed your preparation at A&amp;M-San Antonio, you are part of this network for life: as a candidate, as a first-year teacher finding your footing, and as the veteran who one day mentors the next Jaguar in the classroom next door. Each month this newsletter will bring you one practical teaching tool, one certification update, one member spotlight, and every event on our calendar. Ready from Day One was the promise of your preparation. This network is how we keep that promise through year one, year two, and year three.</p>
+      <h2>Novice Teacher Tip of the Month: The Two-Minute Reset</h2>
+      <p>When a lesson starts slipping away, do not push louder into the noise. Stop, stand still, and give the class a clear two-minute reset: one instruction, one countdown, one restart. Structure lowers the temperature faster than volume ever will. Try it this week and reply to tell us how it went; we will share results (anonymously) next issue.</p>
+      <h2>Certification Corner</h2>
+      <ul>
+        <li>If you are employed but not yet certified: HB 2 created real money for finishing. Teachers hired uncertified in 2022-23 or 2023-24 who earn standard certification can qualify for a $1,000 incentive through their district. Do not leave it on the table.</li>
+        <li>TExES attempts are capped at five per exam. Before you register for a retake, contact our office for free preparation support and a study plan.</li>
+        <li>Walked at graduation but never filed your certification paperwork? Reply to this email. Finishing may be closer than you think.</li>
+      </ul>
+      <h2>Jaguar Spotlight</h2>
+      <p><em>[Each issue will feature one network member: a first-year teacher's win, a mentor's advice, or an alum's milestone. Nominate yourself or a colleague by replying to this newsletter.]</em></p>
+      <h2>Mark Your Calendar</h2>
+      <ul>
+        <li>Teacher Fair (with the Office of Clinical Experiences): date TBA. Districts, reserve your table early.</li>
+        <li>Fall Induction Workshop: "Surviving October," a working session for first-year teachers. Details next issue.</li>
+        <li>JAGSymposium and Jags ROAR: dates announced through this newsletter, the program website, and social channels.</li>
+      </ul>
+      <h2>Stay Connected</h2>
+      <p>Update your employment status and contact information in two minutes at the link below. Every completed update helps us bring resources, events, and support to the right campuses. [Link] · [Program website] · [Social handles]</p>
+    </section>
+
+    <!-- PD -->
+    <section id="pd" role="tabpanel">
+      <div class="dochead">
+        <div>
+          <div class="kicker">Document Four · Sample Work Product</div>
+          <h1>Induction PD Session Outline</h1>
+        </div>
+      </div>
+      <div class="note">Prepared as a sample for interview purposes: a complete working session designed for the month first-year teachers need it most.</div>
+      <h2 style="margin-top:6px">Surviving October: A Working Session for First-Year Teachers</h2>
+      <h3>Why this session</h3>
+      <p>October is the documented low point of the first-year teacher's arc: the novelty is gone, the grading is real, and the first report cards are due. This session targets the exact month teachers decide, quietly, whether they are coming back next year. Retention work happens here, not in June.</p>
+      <h3>Audience and format</h3>
+      <p>TAMUSA graduates in years 1-3, plus invited campus mentors. Ninety minutes, working-session format: no sit-and-get, every participant leaves with completed tools. Offered on a partner district campus after school, repeated across two host sites, with a virtual option recorded for members who cannot attend.</p>
+      <h3>Objectives</h3>
+      <ul>
+        <li>Every participant leaves with a completed two-week planning frame for their hardest class period.</li>
+        <li>Every participant leaves with one classroom management reset routine, rehearsed with a partner.</li>
+        <li>Every participant identifies one person on their campus they will ask for help this month, and one thing they will stop doing to reclaim time.</li>
+      </ul>
+      <h3>Agenda</h3>
+      <ul>
+        <li><strong>0:00-0:10</strong> Arrival and the honest check-in: "What is October actually like?" Normalize the dip with the data: it happens to nearly everyone, and it passes.</li>
+        <li><strong>0:10-0:35</strong> Structure block: the two-week planning frame. Participants build it live for their own hardest class using their real scope and sequence.</li>
+        <li><strong>0:35-1:00</strong> Management block: the reset routine. Model, then pair-rehearse. Focus on lowering temperature with structure rather than volume.</li>
+        <li><strong>1:00-1:20</strong> Sustainability block: subtract before you add. Each teacher cuts one task that does not serve students and names one campus ally to lean on.</li>
+        <li><strong>1:20-1:30</strong> Commitments, exit survey, and scheduling of optional classroom visits with the Director of Teacher Education Induction.</li>
+      </ul>
+      <h3>Materials and logistics</h3>
+      <p>Printed planning frames, timer, sign-in linked to the graduate database, exit survey (three questions, ninety seconds). Facilities: one classroom per host site. Cost: printing and light refreshments; fundable under district HB 2 mentorship allotments as structured induction programming.</p>
+      <h3>Follow-up and measures</h3>
+      <ul>
+        <li>Within one week: recap email with tools attached to all network members, including non-attendees.</li>
+        <li>Within one month: classroom visit offered to every attendee; visits logged in the graduate database.</li>
+        <li>Measures: attendance, exit survey satisfaction, visit uptake, and November contact rate. Reported to the Dean's Office in the quarterly induction report.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <span>Prepared for the Search Committee · College of Education and Human Development · Texas A&amp;M University-San Antonio</span>
+      <span>Matthew Short, Ed.D. · July 2026</span>
+    </footer>
+  </main>
+</div>
+
+<script>
+  const tabs = document.querySelectorAll('.tab');
+  const sections = document.querySelectorAll('main section');
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => t.setAttribute('aria-selected', 'false'));
+      tab.setAttribute('aria-selected', 'true');
+      sections.forEach(s => s.classList.remove('active'));
+      document.getElementById(tab.dataset.target).classList.add('active');
+      if (window.innerWidth <= 860) {
+        document.querySelector('main').scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+  });
+</script>
+</body>
+</html>
